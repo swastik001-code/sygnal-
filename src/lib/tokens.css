@@ -1,0 +1,44 @@
+/* Sygnal Design Tokens — CSS Custom Properties */
+:root {
+  /* Colors */
+  --color-bg-void: #f8f8f6;
+  --color-bg-panel: #f1f0ec;
+  --color-line-steel: #d8d5cd;
+  --color-text-signal: #191917;
+  --color-text-steel: #67645d;
+  --color-accent-amber: #a86b20;
+
+  /* Typography */
+  --font-display: "Suisse Int'l", "Inter Tight", "Inter", sans-serif;
+  --font-body: "Inter", "General Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", "Berkeley Mono", monospace;
+
+  /* Shape */
+  --radius-base: 4px;
+
+  /* Fluid type scale */
+  --text-xs: clamp(0.6875rem, 0.6rem + 0.2vw, 0.75rem);       /* 11-12px */
+  --text-sm: clamp(0.8125rem, 0.75rem + 0.25vw, 0.875rem);     /* 13-14px */
+  --text-base: clamp(0.9375rem, 0.85rem + 0.3vw, 1.0625rem);   /* 15-17px */
+  --text-lg: clamp(1.125rem, 1rem + 0.4vw, 1.3125rem);         /* 18-21px */
+  --text-xl: clamp(1.375rem, 1.15rem + 0.6vw, 1.75rem);        /* 22-28px */
+  --text-2xl: clamp(1.75rem, 1.4rem + 1vw, 2.5rem);            /* 28-40px */
+  --text-3xl: clamp(2.25rem, 1.7rem + 1.5vw, 3.5rem);          /* 36-56px */
+  --text-4xl: clamp(2.75rem, 2rem + 2vw, 4.5rem);              /* 44-72px */
+
+  /* Spacing */
+  --space-xs: clamp(0.5rem, 0.4rem + 0.25vw, 0.75rem);
+  --space-sm: clamp(0.75rem, 0.6rem + 0.4vw, 1rem);
+  --space-md: clamp(1rem, 0.8rem + 0.6vw, 1.5rem);
+  --space-lg: clamp(1.5rem, 1.2rem + 1vw, 2.5rem);
+  --space-xl: clamp(2rem, 1.5rem + 1.5vw, 3.5rem);
+  --space-2xl: clamp(3rem, 2rem + 2.5vw, 5rem);
+  --space-3xl: clamp(4rem, 3rem + 3vw, 7rem);
+
+  /* Motion */
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 150ms;
+  --duration-reveal: 750ms;
+  --duration-camera: 1.8s;
+  --duration-pulse: 1.2s;
+}

@@ -1,0 +1,151 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@import "./lib/tokens.css";
+
+/* ===== Global Reset & Base Styles ===== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--color-bg-void);
+  color: var(--color-text-signal);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto; /* Lenis handles smooth scrolling */
+}
+
+body {
+  background-color: var(--color-bg-void);
+  color: var(--color-text-signal);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===== Typography Classes ===== */
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Instrument-style label (uppercase, tracked) */
+.label-instrument {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-steel);
+}
+
+/* ===== Fluid Typography ===== */
+
+.text-xs { font-size: var(--text-xs); }
+.text-sm { font-size: var(--text-sm); }
+.text-base { font-size: var(--text-base); }
+.text-lg { font-size: var(--text-lg); }
+.text-xl { font-size: var(--text-xl); }
+.text-2xl { font-size: var(--text-2xl); }
+.text-3xl { font-size: var(--text-3xl); }
+.text-4xl { font-size: var(--text-4xl); }
+
+/* ===== Color Utilities ===== */
+
+.text-signal { color: var(--color-text-signal); }
+.text-steel { color: var(--color-text-steel); }
+.text-amber { color: var(--color-accent-amber); }
+.bg-void { background-color: var(--color-bg-void); }
+.bg-panel { background-color: var(--color-bg-panel); }
+.border-steel { border-color: var(--color-line-steel); }
+
+/* ===== Selection ===== */
+
+::selection {
+  background-color: var(--color-accent-amber);
+  color: var(--color-bg-void);
+}
+
+/* ===== Focus Styles ===== */
+
+:focus-visible {
+  outline: 1px solid var(--color-accent-amber);
+  outline-offset: 2px;
+}
+
+/* ===== Scrollbar Styling ===== */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-line-steel);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-steel);
+}
+
+/* ===== Canvas Layer ===== */
+
+.scene-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ===== Page Content Layer ===== */
+
+.page-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== Section Base ===== */
+
+.section {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+}
+
+/* ===== Reduced Motion ===== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
